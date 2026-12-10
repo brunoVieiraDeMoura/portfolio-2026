@@ -132,4 +132,19 @@ html,body{overflow-x:hidden}
   .play{width:56px;height:40px}.play::after{left:22px;top:11px;border-width:9px 0 9px 15px}
   .stack{word-break:break-word}
   .hero-actions .btn{flex:1 1 auto;text-align:center}
+  .cv-links{line-height:2.2}
+  .cv-links a{display:inline-block;padding:.15rem .1rem}
+  .contact .hero-actions .btn{flex:1 1 40%}
+}
+
+/* hero centralizada */
+.hero-in{text-align:center}
+.hero h1{margin-inline:auto;text-wrap:balance;max-width:24ch}
+.hero .lead{text-wrap:pretty}
+@media (max-width:600px){.hero h1 br{display:none}.hero h1{max-width:13ch}}
+.hero .lead{margin-inline:auto}
+.hero .hero-actions{justify-content:center}
+.hero .stats li{text-align:center}
+@media (max-width:819px){
+  .hero .hero-actions{flex-direction:column;align-items:stretch;max-width:420px;margin-inline:auto}
 }
