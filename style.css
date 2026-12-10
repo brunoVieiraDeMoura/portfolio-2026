@@ -21,7 +21,8 @@ a{color:inherit}
 .nav nav a{text-decoration:none;opacity:.85}
 .nav nav a:hover{opacity:1;color:var(--gold)}
 .nav-cta{border:1px solid var(--gold);padding:.35rem .8rem;border-radius:3px;color:var(--gold)!important;opacity:1!important}
-@media (max-width:640px){.nav nav a:not(.nav-cta){display:none}}
+@media (max-width:640px){.nav{padding:.7rem 1rem}.nav nav{gap:.7rem;font-size:.85rem}.nav nav a[href="#ia"]{display:none}.brand{font-size:1.15rem}}
+@media (max-width:380px){.nav nav a[href="#projetos"]{display:none}}
 
 /* hero */
 .hero{position:relative;color:#fff;background:var(--ink);overflow:hidden}
@@ -118,3 +119,17 @@ footer{background:var(--ink);color:#8d97a6;font-size:.85rem;padding:1.5rem 0}
 .play::after{content:"";position:absolute;left:27px;top:14px;border-style:solid;border-width:10px 0 10px 17px;border-color:transparent transparent transparent #fff}
 .yt:hover .play,.yt:focus-visible .play{background:#e3b65b}
 .gallery figure:has(iframe) figcaption{display:none}
+
+/* mobile: âncoras, legendas e vídeos */
+section[id]{scroll-margin-top:72px}
+html,body{overflow-x:hidden}
+@media (max-width:819px){
+  .gallery{gap:1.1rem}
+  .gallery figure{background:transparent;border-radius:0}
+  .gallery .yt,.gallery iframe{border-radius:3px;overflow:hidden;aspect-ratio:16/9;height:auto}
+  .gallery figcaption{position:static;background:none;color:var(--muted);padding:.35rem 0 0;font-size:.82rem}
+  .gallery figure:has(iframe) figcaption{display:block}
+  .play{width:56px;height:40px}.play::after{left:22px;top:11px;border-width:9px 0 9px 15px}
+  .stack{word-break:break-word}
+  .hero-actions .btn{flex:1 1 auto;text-align:center}
+}
