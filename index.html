@@ -54,9 +54,9 @@
     <p class="sub">MMORPG 3D online feito em Godot 4.7. Do cliente ao servidor, do banco ao launcher — um desenvolvedor orquestrando agentes de IA.</p>
 
     <div class="gallery">
-      <figure class="g-main"><img src="img/game_I4_vila_0.jpg" alt="Vila de Eldor Online durante o dia, vista isométrica" loading="lazy"><figcaption>Vila · captura do jogo</figcaption></figure>
-      <figure><img src="img/game_H6_noite_0.jpg" alt="Cidade à noite com fonte e loja de ferreiros" loading="lazy"><figcaption>Ciclo dia/noite</figcaption></figure>
-      <figure><img src="img/game_D0_porto_0.jpg" alt="Porto nevado com casas de madeira" loading="lazy"><figcaption>Porto glacial</figcaption></figure>
+      <figure class="g-main"><button class="yt" data-id="_OaHO8aRjuk" aria-label="Assistir gameplay do Eldor Online"><img src="https://i.ytimg.com/vi/_OaHO8aRjuk/maxresdefault.jpg" alt="Gameplay do Eldor Online" loading="lazy"><span class="play"></span></button><figcaption>Gameplay · vídeo</figcaption></figure>
+      <figure><button class="yt" data-id="TXN2euJXtYw" aria-label="Assistir tutorial das classes"><img src="https://i.ytimg.com/vi/TXN2euJXtYw/maxresdefault.jpg" alt="Tutorial das classes do Eldor Online" loading="lazy"><span class="play"></span></button><figcaption>Área de tutorial · classes</figcaption></figure>
+      <figure><button class="yt" data-id="5Y42tLvswNY" aria-label="Assistir gameplay curta do Litch"><img src="https://i.ytimg.com/vi/5Y42tLvswNY/maxresdefault.jpg" alt="Gameplay curta: Litch" loading="lazy"><span class="play"></span></button><figcaption>Litch · gameplay curta</figcaption></figure>
     </div>
 
     <div class="cards">
@@ -155,5 +155,13 @@
 
 </main>
 <footer><div class="wrap">© 2026 Bruno Vieira de Moura · Tecnólogo em Tecnologia da Informação — UCAM</div></footer>
+<script>
+document.querySelectorAll('.yt').forEach(b=>b.addEventListener('click',()=>{
+  const f=document.createElement('iframe');
+  f.src='https://www.youtube-nocookie.com/embed/'+b.dataset.id+'?autoplay=1&rel=0';
+  f.title=b.getAttribute('aria-label'); f.allow='autoplay; encrypted-media; picture-in-picture; fullscreen'; f.allowFullscreen=true;
+  b.replaceWith(f);
+}));
+</script>
 </body>
 </html>
