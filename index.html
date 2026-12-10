@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bruno Vieira de Moura — Desenvolvedor de Jogos & Full‑Stack</title>
+<meta name="description" content="Desenvolvedor de jogos (Godot) e full‑stack. Criador do Eldor Online, MMORPG 3D online em Closed Alpha. Next.js, Supabase e engenharia com agentes de IA.">
+<meta property="og:title" content="Bruno Vieira de Moura — Jogos & Full‑Stack">
+<meta property="og:description" content="Criador do Eldor Online (Godot 4, multiplayer autoritativo). Produtos web em produção. Engenharia com IA (Claude Code).">
+<meta property="og:image" content="img/game_I4_vila_0.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='6' fill='%23131a24'/><text x='16' y='22' font-family='Georgia' font-size='17' font-weight='700' text-anchor='middle' fill='%23e3b65b'>B</text></svg>">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <a class="brand" href="#topo">Bruno<span>.</span></a>
+  <nav>
+    <a href="#eldor">Eldor Online</a>
+    <a href="#projetos">Projetos</a>
+    <a href="#ia">IA</a>
+    <a href="#contato" class="nav-cta">Contato</a>
+  </nav>
+</header>
+
+<main id="topo">
+
+<section class="hero">
+  <div class="hero-bg" style="background-image:url('img/eldor_key.jpg')"></div>
+  <div class="wrap hero-in">
+    <p class="kicker">Rio de Janeiro · remoto</p>
+    <h1>Eu construo jogos online<br>e produtos que vão <em>pro ar</em>.</h1>
+    <p class="lead">Desenvolvedor de jogos (Godot) e full‑stack. Criei sozinho o <b>Eldor Online</b>, um MMORPG 3D com servidor autoritativo, hoje em Closed Alpha com jogadores. Trabalho com agentes de IA (Claude Code) todos os dias desde dez/2025.</p>
+    <div class="hero-actions">
+      <a class="btn" href="#eldor">Ver o Eldor Online</a>
+      <a class="btn ghost" href="cv/bruno-moura-2026-pt.pdf" download>Baixar currículo</a>
+    </div>
+    <ul class="stats">
+      <li><b>~1.600</b><span>commits no jogo</span></li>
+      <li><b>145 mil</b><span>linhas de GDScript</span></li>
+      <li><b>100</b><span>jogadores no mesmo mapa a 60 ticks/s</span></li>
+      <li><b>3+ anos</b><span>entregando em produção</span></li>
+    </ul>
+  </div>
+</section>
+
+<section id="eldor" class="band">
+  <div class="wrap">
+    <p class="kicker">Projeto principal · out/2026 → hoje</p>
+    <h2>Eldor Online</h2>
+    <p class="sub">MMORPG 3D online feito em Godot 4.7. Do cliente ao servidor, do banco ao launcher — um desenvolvedor orquestrando agentes de IA.</p>
+
+    <div class="gallery">
+      <figure class="g-main"><img src="img/game_I4_vila_0.jpg" alt="Vila de Eldor Online durante o dia, vista isométrica" loading="lazy"><figcaption>Vila · captura do jogo</figcaption></figure>
+      <figure><img src="img/game_H6_noite_0.jpg" alt="Cidade à noite com fonte e loja de ferreiros" loading="lazy"><figcaption>Ciclo dia/noite</figcaption></figure>
+      <figure><img src="img/game_D0_porto_0.jpg" alt="Porto nevado com casas de madeira" loading="lazy"><figcaption>Porto glacial</figcaption></figure>
+    </div>
+
+    <div class="cards">
+      <article><h3>Gameplay</h3><p>Combate e habilidades com interrupção de conjuração, 17 classes, IA e navegação de monstros, missões, grupo, troca, leilão, correio, mercado e pets — orientado a dados.</p></article>
+      <article><h3>Multiplayer</h3><p>Servidor dedicado autoritativo (ENet + DTLS), snapshots com interpolação no cliente, limites por IP e por pacote, painel de GM com cargos de staff.</p></article>
+      <article><h3>Performance</h3><p>Teste de carga próprio: 100 jogadores no mesmo mapa, 11,5 ms por tick (p95 16,5 ms) numa VPS de 2 vCPU. 72 shaders próprios, grama com MultiMesh.</p></article>
+      <article><h3>Qualidade e entrega</h3><p>~490 testes automatizados, fila de publicação que testa a HUD antes de soltar o patch, launcher com patch assinado, bugs dos jogadores triados a cada 10 min.</p></article>
+    </div>
+
+    <div class="stack">Godot 4.7 · GDScript · ENet/DTLS · Shaders · Supabase/Postgres · Python · Next.js · Blender</div>
+    <a class="link-arrow" href="https://eldoronline.com.br" target="_blank" rel="noopener">eldoronline.com.br</a>
+  </div>
+</section>
+
+<section id="projetos">
+  <div class="wrap">
+    <p class="kicker">Em produção</p>
+    <h2>Outros projetos</h2>
+    <div class="projects">
+      <article class="proj">
+        <a href="https://www.arquiteturaorganizada.com.br" target="_blank" rel="noopener" class="shot"><img src="img/site_arquitetura.jpg" alt="Site Arquitetura Organizada" loading="lazy"></a>
+        <div class="proj-body">
+          <span class="tag live">no ar</span>
+          <h3>Arquitetura Organizada</h3>
+          <p>Produto próprio: sites com CMS completo para escritórios de arquitetura — projetos, depoimentos, FAQs e editor de texto.</p>
+          <p class="mono">Next.js · Supabase · TipTap · Tailwind · Vercel</p>
+          <a class="link-arrow" href="https://www.arquiteturaorganizada.com.br" target="_blank" rel="noopener">arquiteturaorganizada.com.br</a>
+        </div>
+      </article>
+      <article class="proj">
+        <a href="https://www.tdagenda.com.br" target="_blank" rel="noopener" class="shot"><img src="img/site_tdagenda.jpg" alt="Site do TDAgenda" loading="lazy"></a>
+        <div class="proj-body">
+          <span class="tag">app</span>
+          <h3>TDAgenda</h3>
+          <p>App de rotina para quem tem TDAH: blocos de tempo e lembretes, offline/online, celular e Windows.</p>
+          <p class="mono">Expo · React Native · TypeScript · Supabase · Next.js</p>
+          <a class="link-arrow" href="https://www.tdagenda.com.br" target="_blank" rel="noopener">tdagenda.com.br</a>
+        </div>
+      </article>
+      <article class="proj">
+        <a href="https://torneio-passaro.vercel.app" target="_blank" rel="noopener" class="shot"><img src="img/site_torneio.jpg" alt="Plataforma aveum de torneios" loading="lazy"></a>
+        <div class="proj-body">
+          <span class="tag">tempo real</span>
+          <h3>aveum — torneios ao vivo</h3>
+          <p>Torneios de canto de pássaro com placar em tempo real, inscrição por QR Code, aprovação e ranking.</p>
+          <p class="mono">Next.js · Supabase Realtime · TypeScript</p>
+          <a class="link-arrow" href="https://torneio-passaro.vercel.app" target="_blank" rel="noopener">torneio-passaro.vercel.app</a>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section id="ia" class="band dark">
+  <div class="wrap">
+    <p class="kicker">Como eu trabalho</p>
+    <h2>Engenharia com agentes de IA</h2>
+    <p class="sub">Uso o Claude Code como ferramenta central desde dez/2025 — com processo, não no improviso.</p>
+    <ol class="steps">
+      <li><b>Skills próprias</b><span>~55 skills (Godot, Blender, game feel, TDD, design system) que empacotam o conhecimento do projeto.</span></li>
+      <li><b>Modelo certo por tarefa</b><span>Regra que classifica cada tarefa e delega a subagentes Haiku, Sonnet ou Opus; agentes revisores de código, segurança e performance.</span></li>
+      <li><b>Várias sessões em paralelo</b><span>Trava de arquivos, cadeado da engine, fila de publicação e mensagens entre sessões; Claude e Codex com handoff documentado.</span></li>
+      <li><b>Pronto só com prova</b><span>Plan mode, testes headless, verificação por agente independente e documentação que humanos e IA conseguem seguir.</span></li>
+    </ol>
+  </div>
+</section>
+
+<section id="stack">
+  <div class="wrap two">
+    <div>
+      <p class="kicker">Ferramentas</p>
+      <h2>Stack</h2>
+    </div>
+    <dl class="skills">
+      <dt>Jogos</dt><dd>Godot 4 · GDScript · multiplayer cliente‑servidor · shaders · UI de jogo · Blender</dd>
+      <dt>Web & mobile</dt><dd>React · Next.js · React Native/Expo · TypeScript · Tailwind · Material UI</dd>
+      <dt>Back & dados</dt><dd>Supabase (Postgres, Auth, RLS, Realtime) · Node.js · Python · APIs REST · VPS Linux</dd>
+      <dt>Integrações</dt><dd>Stripe · Mercado Pago · OAuth · Google/Meta/TikTok Ads · Vercel</dd>
+      <dt>IA</dt><dd>Claude Code · subagentes · MCP · hooks · Codex</dd>
+    </dl>
+  </div>
+</section>
+
+<section id="contato" class="band contact">
+  <div class="wrap">
+    <h2>Vamos conversar?</h2>
+    <p class="sub">Aberto a vagas de desenvolvimento de jogos e full‑stack — remoto, contrato ou CLT.</p>
+    <div class="hero-actions">
+      <a class="btn" href="mailto:bruno.moura.code@gmail.com">bruno.moura.code@gmail.com</a>
+      <a class="btn ghost" href="https://www.linkedin.com/in/bruno-vieira-de-moura-ab1820258" target="_blank" rel="noopener">LinkedIn</a>
+      <a class="btn ghost" href="https://github.com/brunoVieiraDeMoura" target="_blank" rel="noopener">GitHub</a>
+    </div>
+    <p class="cv-links">Currículos por área: <a href="cv/cv-jogos.pdf">Jogos</a> · <a href="cv/cv-web.pdf">Web</a> · <a href="cv/cv-app.pdf">Mobile</a> · <a href="cv/cv-backend.pdf">Backend</a> · <a href="cv/bruno-moura-2026-pt.pdf">Completo</a> · <a href="cv/bruno-moura-2026-en.pdf">English</a></p>
+  </div>
+</section>
+
+</main>
+<footer><div class="wrap">© 2026 Bruno Vieira de Moura · Tecnólogo em Tecnologia da Informação — UCAM</div></footer>
+</body>
+</html>
